@@ -10,13 +10,20 @@ Ideally, it should support the same features as the PHP engine. It is difficult 
 
 + **C++**
   + [polarPHP](https://github.com/polarphp/polarphp): Make PHP the language better (让 PHP 语言变得更加美好)
++ **Erlang**
+  + [ephp](https://github.com/bragful/ephp): PHP Interpreter pure 100% Erlang. 
 + **Go**
   + [Go](https://baremetalphp.com/): Lightning-fast PHP framework powered by Go. Persistent workers, hot reload, and multi-pool concurrency—without extensions. 
   + [GoPHP]( github.com/MasterZydra/GoPHP): QIQ (Quick Interpreter for Quasi-PHP, /kik/) is an implementation of the PHP language specification written in the Go programming language.
-  + [Goro](https://github.com/KarpelesLab/goro)
+  + [Goro](https://github.com/KarpelesLab/goro): PHP engine implemented in pure Go. Feature-complete for PHP 8.5 language features.
+  + [PHPscript](https://github.com/titpetric/phpscript): This is a PHP interpreter written in Go, with a bytecode backend and an HTTP server built in. 
   + [Roadrunner](https://roadrunner.dev/): Modernizing PHP Applications with Golang.
 + **Java**
+	+ [Caucho](https://www.caucho.com/resin-3.1/doc/quercus.xtp#IntroductiontoQuercus): 100% Java implementation of the PHP language. 
+	+ [GraalPHP](https://github.com/abertschi/graalphp): Use your favorite Java IDE and development tools, and then compile your application ahead-of-time into an executable with GraalVM Native Image
 	+ [jphp](https://github.com/jphp-group/jphp): dormant, last updated about six years ago.
++ **Javascript**
+  + [uniter PHP](https://phptojs.com/): Run PHP client-side in the browser or in Node.js.
 + **PHP**
 	+ `eval()` in PHP: the official engine itself, running a PHP script that runs PHP code. 
 + **Rust**
@@ -35,18 +42,21 @@ Ideally, it should support the same features as the PHP engine. It is difficult 
 
 These projects were mentioned and reviewed, though they are not listed above, because they do not meet some inclusion criteria. Since they get requested often, they are listed here for reminder. This might change in the future.
 
-+ [FrankenPHP](https://frankenphp.dev/): a **Go** application server that embeds the official PHP engine, so it is not a rewrite of the engine.
 + [4php](https://github.com/pejman-hkh/4php): This is a public archive.
++ [elephc](https://elephc.dev/): this is an AOT compiler, which compile PHP to binary code. This is not a PHP engine.
++ [FrankenPHP](https://frankenphp.dev/): a **Go** application server that embeds the official PHP engine, so it is not a rewrite of the engine.
++ [HippyVM](https://morepypy.blogspot.com/2012/07/hello-everyone.html): **Python** based PHP interpreted, written with RPython, Python-based.
++ [kphp](https://vkcom.github.io/kphp/): Kphp compiles PHP to C++, which is then compiled to binary.
 + [PH7](github.com/symisc/PH7): This is a public archive.
 + [php2wasm](https://github.com/makalin/php2wasm) : this compiles PHP code to **wasm**. This is not a PHP engine.
-+ [elephc](https://elephc.dev/): this is an AOT compiler, which compile PHP to binary code. This is not a PHP engine.
-+ [HippyVM](https://morepypy.blogspot.com/2012/07/hello-everyone.html): **Python** based PHP interpreted, written with RPython, Python-based.
 + [roadsend PHP raven](https://github.com/weyrick/roadsend-php-raven): public archive of PHP **C++** engine.
 + [tharzen](https://github.com/tharzen/php-interpreter) PHP in **TypeScript**: archived in March 2023.
 
 # Contributing
 
 This list collects PHP engine rewrites. The PHP engine is also  called the PHP binary, the runtime, or the virtual machine. 
+
+This list was completed with the help of [Alternative Interpreters](https://github.com/gakowalski/alternative-interpreters). 
 
 ## Inclusion criteria
 
